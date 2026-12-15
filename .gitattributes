@@ -1,0 +1,3 @@
+# Keep text files with LF line endings on every machine, so the generated SVGs
+# stay byte-for-byte equal to what scripts/build-assets.mjs writes.
+* text=auto eol=lf
